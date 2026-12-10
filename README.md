@@ -1,4 +1,4 @@
-<p align="right">
+﻿<p align="right">
   <img src="./assets/flags/us.svg" width="16" align="absmiddle" alt="EN" /> <strong>EN</strong>
   &nbsp;·&nbsp;
   <a href="./README.pt-BR.md"><img src="./assets/flags/br.svg" width="16" align="absmiddle" alt="PT-BR" /> PT-BR</a>
@@ -14,9 +14,6 @@
 
 ![context-diet-mcp preview](assets/preview.png)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
-[![MCP Compatible](https://img.shields.io/badge/MCP-Claude%20%7C%20Cursor%20%7C%20Antigravity-emerald.svg)](https://modelcontextprotocol.io/)
 
 AI coding agents burn massive context windows when they read raw JSON telemetry logs, multi-megabyte browser SQLite databases, or full knowledge graphs directly. **`context-diet-mcp`** sits between your local desktop state and your LLM client, aggregating and trimming data into deterministic, token-minimal JSON payloads.
 
