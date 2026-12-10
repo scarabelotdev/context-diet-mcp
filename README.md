@@ -1,3 +1,13 @@
+<p align="right">
+  <img src="./assets/flags/us.svg" width="16" align="absmiddle" alt="EN" /> <strong>EN</strong>
+  &nbsp;·&nbsp;
+  <a href="./README.pt-BR.md"><img src="./assets/flags/br.svg" width="16" align="absmiddle" alt="PT-BR" /> PT-BR</a>
+  &nbsp;·&nbsp;
+  <a href="./README.ja.md"><img src="./assets/flags/jp.svg" width="16" align="absmiddle" alt="日本語" /> 日本語</a>
+  &nbsp;·&nbsp;
+  <a href="./README.zh-CN.md"><img src="./assets/flags/cn.svg" width="16" align="absmiddle" alt="中文" /> 中文</a>
+</p>
+
 # context-diet-mcp
 
 > **Compress raw desktop telemetry, browser history, system vitals, knowledge graphs, and 6-hour activity digests by 15x–1,500x before feeding them to LLM agents via MCP.**
