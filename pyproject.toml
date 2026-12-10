@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "context-diet-mcp"
+version = "0.1.0"
+description = "Compress desktop telemetry, browser history, system vitals, and digests by 15x-1500x before feeding them to LLM agents via MCP."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+    "pywin32>=306; sys_platform == 'win32'",
+]
+
+[project.scripts]
+context-diet-mcp = "server:main"
